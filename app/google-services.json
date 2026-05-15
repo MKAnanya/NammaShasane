@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "236784059580",
+    "project_id": "ananya-internship-project",
+    "storage_bucket": "ananya-internship-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236784059580:android:a70964713a17af55e47cb9",
+        "android_client_info": {
+          "package_name": "com.example.nammashasane"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPJttlmnetLkIoK01Aeycf0HEK5unTquI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
